@@ -1,5 +1,5 @@
 pkgname=phx-tonal-palettes
-pkgver=2.0.0
+pkgver=2.1.0
 pkgrel=1
 pkgdesc="sRGB/Display P3/Rec 2020 tonal palettes based on Material You tones in HCT space."
 arch=("x86_64")
