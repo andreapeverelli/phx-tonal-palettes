@@ -44,6 +44,12 @@ for base_color, hct_value in colors.items():
 
     for tone in tones:
         palette[base_color].append({
+            "oklch":
+                color
+                    .clone()
+                    .set("tone", tone)
+                    .convert("oklch")
+                    .to_string(fit={"method": "hct-chroma", "jnd": 0.0}),
             "srgb":
                 color
                     .clone()
